@@ -265,7 +265,7 @@ def generate_chatgpt_report(status):
     # REMOVE HARDCODED API KEY WHEN GOING TO PRODUCTION.
     headers = {
         "Content-Type": "application/json",
-        "Authorization": "Bearer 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"
+        "Authorization": "Bearer ****"
     }
     payload = {
         "model": "gpt-5.1",
